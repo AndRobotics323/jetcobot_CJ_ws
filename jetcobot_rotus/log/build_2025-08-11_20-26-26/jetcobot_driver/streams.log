@@ -1,0 +1,25 @@
+[1.372s] Invoking command in '/home/jetcobot/CJ_ws/jetcobot_rotus/src/jetcobot_driver': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_driver/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/jetcobot_driver build --build-base /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_driver/build install --record /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_driver/install.log --single-version-externally-managed install_data
+[1.787s] running egg_info
+[1.820s] writing ../../build/jetcobot_driver/jetcobot_driver.egg-info/PKG-INFO
+[1.820s] writing dependency_links to ../../build/jetcobot_driver/jetcobot_driver.egg-info/dependency_links.txt
+[1.821s] writing entry points to ../../build/jetcobot_driver/jetcobot_driver.egg-info/entry_points.txt
+[1.822s] writing requirements to ../../build/jetcobot_driver/jetcobot_driver.egg-info/requires.txt
+[1.822s] writing top-level names to ../../build/jetcobot_driver/jetcobot_driver.egg-info/top_level.txt
+[1.889s] reading manifest file '../../build/jetcobot_driver/jetcobot_driver.egg-info/SOURCES.txt'
+[1.890s] writing manifest file '../../build/jetcobot_driver/jetcobot_driver.egg-info/SOURCES.txt'
+[1.891s] running build
+[1.891s] running build_py
+[1.891s] copying jetcobot_driver/sync_plan.py -> /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_driver/build/lib/jetcobot_driver
+[1.891s] running install
+[1.901s] running install_lib
+[1.934s] copying /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_driver/build/lib/jetcobot_driver/sync_plan.py -> /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_driver/lib/python3.12/site-packages/jetcobot_driver
+[1.935s] byte-compiling /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_driver/lib/python3.12/site-packages/jetcobot_driver/sync_plan.py to sync_plan.cpython-312.pyc
+[1.936s] running install_data
+[1.937s] running install_egg_info
+[1.971s] removing '/home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_driver/lib/python3.12/site-packages/jetcobot_driver-0.0.0-py3.12.egg-info' (and everything under it)
+[1.971s] Copying ../../build/jetcobot_driver/jetcobot_driver.egg-info to /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_driver/lib/python3.12/site-packages/jetcobot_driver-0.0.0-py3.12.egg-info
+[1.973s] running install_scripts
+[2.183s] Installing sync_plan script to /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_driver/lib/jetcobot_driver
+[2.183s] Installing sync_plan_nx script to /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_driver/lib/jetcobot_driver
+[2.184s] writing list of installed files to '/home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_driver/install.log'
+[2.263s] Invoked command in '/home/jetcobot/CJ_ws/jetcobot_rotus/src/jetcobot_driver' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_driver/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/jetcobot_driver build --build-base /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_driver/build install --record /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_driver/install.log --single-version-externally-managed install_data

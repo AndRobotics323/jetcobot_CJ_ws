@@ -1,0 +1,66 @@
+[0.021s] Invoking command in '/home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jetcobot/CJ_ws/jetcobot_rotus/src/jetcobot_description -DCMAKE_INSTALL_PREFIX=/home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description
+[0.476s] -- The C compiler identification is GNU 13.3.0
+[0.839s] -- The CXX compiler identification is GNU 13.3.0
+[0.887s] -- Detecting C compiler ABI info
+[1.088s] -- Detecting C compiler ABI info - done
+[1.103s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.104s] -- Detecting C compile features
+[1.105s] -- Detecting C compile features - done
+[1.125s] -- Detecting CXX compiler ABI info
+[1.320s] -- Detecting CXX compiler ABI info - done
+[1.336s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.337s] -- Detecting CXX compile features
+[1.337s] -- Detecting CXX compile features - done
+[1.367s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.627s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.892s] -- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.120s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.120s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.122s] -- Added test 'lint_cmake' to check CMake code style
+[2.123s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.126s] -- Added test 'xmllint' to check XML markup files
+[2.130s] -- Configuring done (2.1s)
+[2.141s] -- Generating done (0.0s)
+[2.148s] -- Build files have been written to: /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description
+[2.158s] Invoked command in '/home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jetcobot/CJ_ws/jetcobot_rotus/src/jetcobot_description -DCMAKE_INSTALL_PREFIX=/home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description
+[2.160s] Invoking command in '/home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description -- -j4 -l4
+[2.235s] Invoked command in '/home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description -- -j4 -l4
+[2.254s] Invoking command in '/home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description
+[2.269s] -- Install configuration: ""
+[2.269s] -- Up-to-date: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/launch
+[2.269s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/launch/display.launch.py
+[2.269s] -- Up-to-date: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes
+[2.269s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/1_Link.STL
+[2.271s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/3_Link.STL
+[2.273s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/gripper_base.dae
+[2.278s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/gripper_left3.dae
+[2.280s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/gripper_right3.dae
+[2.281s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/jiazhua_Link.STL
+[2.282s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/2_Link.STL
+[2.284s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/base_link.STL
+[2.285s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/5_Link.STL
+[2.287s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/camera_Link.STL
+[2.289s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/6_Link.STL
+[2.290s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/4_Link.STL
+[2.292s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/gripper_left1.dae
+[2.292s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/gripper_left2.dae
+[2.293s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/gripper_right1.dae
+[2.294s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/meshes/gripper_right2.dae
+[2.295s] -- Up-to-date: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/urdf
+[2.295s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/urdf/jetcobot.urdf
+[2.296s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/ament_index/resource_index/package_run_dependencies/jetcobot_description
+[2.296s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/ament_index/resource_index/parent_prefix_path/jetcobot_description
+[2.296s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/environment/ament_prefix_path.sh
+[2.296s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/environment/ament_prefix_path.dsv
+[2.296s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/environment/path.sh
+[2.297s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/environment/path.dsv
+[2.297s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/local_setup.bash
+[2.297s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/local_setup.sh
+[2.297s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/local_setup.zsh
+[2.297s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/local_setup.dsv
+[2.298s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/package.dsv
+[2.298s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/ament_index/resource_index/packages/jetcobot_description
+[2.298s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/cmake/jetcobot_descriptionConfig.cmake
+[2.298s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/cmake/jetcobot_descriptionConfig-version.cmake
+[2.298s] -- Installing: /home/jetcobot/CJ_ws/jetcobot_rotus/install/jetcobot_description/share/jetcobot_description/package.xml
+[2.302s] Invoked command in '/home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description

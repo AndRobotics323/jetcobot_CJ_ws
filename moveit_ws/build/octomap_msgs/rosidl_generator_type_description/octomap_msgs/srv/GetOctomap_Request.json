@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "octomap_msgs/srv/GetOctomap_Request",
+      "fields": [
+        {
+          "name": "structure_needs_at_least_one_member",
+          "type": {
+            "type_id": 3,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "octomap_msgs/srv/GetOctomap_Request",
+      "hash_string": "RIHS01_cd35df88d5efc717a01bcca35289d9bb1ea7099ec081cb9ae6c282c269d7fa59"
+    }
+  ]
+}

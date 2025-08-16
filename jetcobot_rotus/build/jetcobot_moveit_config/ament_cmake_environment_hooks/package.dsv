@@ -1,0 +1,4 @@
+source;share/jetcobot_moveit_config/local_setup.bash
+source;share/jetcobot_moveit_config/local_setup.dsv
+source;share/jetcobot_moveit_config/local_setup.sh
+source;share/jetcobot_moveit_config/local_setup.zsh

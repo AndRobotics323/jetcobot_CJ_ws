@@ -1,0 +1,14 @@
+scene_and_ik:
+  ros__parameters:
+    world_frame: "base_link"      # 선반은 환경물이므로 dummy 권장 (base_link 쓰면 여기만 교체)
+
+    shelf_width: 0.32         # 가로 32 cm
+    shelf_depth: 0.20         # 깊이 20 cm
+    shelf_thickness: 0.02     # 두께 2 cm
+
+    # 보드 중심 높이 (z). H=0.35, T=0.02 → [0.01, 0.175, 0.34]
+    shelf_heights: [0.01, 0.175, 0.34]
+
+    # 선반 '중심' 위치 (선택한 world_frame 기준). z=0은 책상 상판 가정
+    shelf_origin: [0.45, 0.00, 0.00]
+    shelf_yaw_deg: 0.0

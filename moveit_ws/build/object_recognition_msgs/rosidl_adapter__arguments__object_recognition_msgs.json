@@ -1,0 +1,13 @@
+{
+  "package_name": "object_recognition_msgs",
+  "non_idl_tuples": [
+    "/home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs:msg/ObjectInformation.msg",
+    "/home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs:msg/ObjectType.msg",
+    "/home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs:msg/RecognizedObject.msg",
+    "/home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs:msg/RecognizedObjectArray.msg",
+    "/home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs:msg/Table.msg",
+    "/home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs:msg/TableArray.msg",
+    "/home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs:srv/GetObjectInformation.srv",
+    "/home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs:action/ObjectRecognition.action"
+  ]
+}

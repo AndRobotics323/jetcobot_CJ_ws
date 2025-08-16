@@ -1,0 +1,497 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+-- Found action_msgs: 2.0.2 (/opt/ros/jazzy/share/action_msgs/cmake)
+-- Found std_msgs: 5.3.5 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found geometry_msgs: 5.3.5 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found sensor_msgs: 5.3.5 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found shape_msgs: 5.3.5 (/opt/ros/jazzy/share/shape_msgs/cmake)
+-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+-- Found PythonExtra: /usr/bin/python3  
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+-- Configuring done (6.8s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs
+[  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[  1%] Built target ament_cmake_python_copy_object_recognition_msgs
+running egg_info
+creating object_recognition_msgs.egg-info
+writing object_recognition_msgs.egg-info/PKG-INFO
+writing dependency_links to object_recognition_msgs.egg-info/dependency_links.txt
+writing top-level names to object_recognition_msgs.egg-info/top_level.txt
+writing manifest file 'object_recognition_msgs.egg-info/SOURCES.txt'
+reading manifest file 'object_recognition_msgs.egg-info/SOURCES.txt'
+writing manifest file 'object_recognition_msgs.egg-info/SOURCES.txt'
+[  1%] Built target ament_cmake_python_build_object_recognition_msgs_egg
+[  1%] Built target object_recognition_msgs__rosidl_generator_type_description
+[  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[  3%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/object_information__description.c.o[0m
+[  4%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/object_information__type_support.c.o[0m
+[  5%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/object_information__functions.c.o[0m
+[  6%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/object_type__description.c.o[0m
+[  7%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/object_type__functions.c.o[0m
+[  8%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/object_type__type_support.c.o[0m
+[  9%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/recognized_object__description.c.o[0m
+[ 10%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/recognized_object__functions.c.o[0m
+[ 11%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/recognized_object__type_support.c.o[0m
+[ 12%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/recognized_object_array__description.c.o[0m
+[ 13%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/recognized_object_array__functions.c.o[0m
+[ 14%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/recognized_object_array__type_support.c.o[0m
+[ 15%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/table__description.c.o[0m
+[ 16%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/table__functions.c.o[0m
+[ 17%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/table__type_support.c.o[0m
+[ 18%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/table_array__description.c.o[0m
+[ 19%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/table_array__functions.c.o[0m
+[ 20%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/msg/detail/table_array__type_support.c.o[0m
+[ 20%] Built target object_recognition_msgs__cpp
+[ 21%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/srv/detail/get_object_information__description.c.o[0m
+[ 22%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/srv/detail/get_object_information__functions.c.o[0m
+[ 23%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/srv/detail/get_object_information__type_support.c.o[0m
+[ 24%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/action/detail/object_recognition__description.c.o[0m
+[ 24%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/action/detail/object_recognition__type_support.c.o[0m
+[ 25%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_c.dir/rosidl_generator_c/object_recognition_msgs/action/detail/object_recognition__functions.c.o[0m
+[ 26%] [32m[1mLinking C shared library libobject_recognition_msgs__rosidl_generator_c.so[0m
+[ 26%] Built target object_recognition_msgs__rosidl_generator_c
+[ 27%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 28%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[ 29%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[ 29%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/object_recognition_msgs/msg/object_information__type_support.cpp.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/object_recognition_msgs/msg/object_type__type_support.cpp.o[0m
+[ 32%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/object_recognition_msgs/msg/recognized_object__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/object_recognition_msgs/msg/object_information__type_support.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/object_recognition_msgs/msg/recognized_object_array__type_support.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/object_recognition_msgs/msg/table__type_support.cpp.o[0m
+[ 36%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/object_recognition_msgs/msg/table_array__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/object_recognition_msgs/srv/get_object_information__type_support.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/object_recognition_msgs/msg/object_type__type_support.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/object_recognition_msgs/action/object_recognition__type_support.cpp.o[0m
+[ 40%] [32m[1mLinking CXX shared library libobject_recognition_msgs__rosidl_typesupport_c.so[0m
+[ 40%] Built target object_recognition_msgs__rosidl_typesupport_c
+[ 41%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[ 42%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/object_recognition_msgs/msg/detail/object_information__type_support.c.o[0m
+[ 43%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/object_recognition_msgs/msg/detail/object_type__type_support.c.o[0m
+[ 44%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/object_recognition_msgs/msg/detail/recognized_object__type_support.c.o[0m
+[ 45%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/object_recognition_msgs/msg/detail/recognized_object_array__type_support.c.o[0m
+[ 46%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/object_recognition_msgs/msg/detail/table__type_support.c.o[0m
+[ 47%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/object_recognition_msgs/msg/detail/table_array__type_support.c.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/object_recognition_msgs/msg/detail/object_information__type_support_c.cpp.o[0m
+[ 49%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/object_recognition_msgs/srv/detail/get_object_information__type_support.c.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/object_recognition_msgs/msg/recognized_object__type_support.cpp.o[0m
+[ 51%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/object_recognition_msgs/action/detail/object_recognition__type_support.c.o[0m
+[ 52%] [32m[1mLinking C shared library libobject_recognition_msgs__rosidl_typesupport_introspection_c.so[0m
+[ 52%] Built target object_recognition_msgs__rosidl_typesupport_introspection_c
+[ 53%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/object_recognition_msgs/msg/recognized_object_array__type_support.cpp.o[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/object_recognition_msgs/msg/detail/object_type__type_support_c.cpp.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/object_recognition_msgs/msg/table__type_support.cpp.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/object_recognition_msgs/msg/detail/dds_fastrtps/object_information__type_support.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/object_recognition_msgs/msg/table_array__type_support.cpp.o[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/object_recognition_msgs/msg/detail/recognized_object__type_support_c.cpp.o[0m
+[ 59%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/object_recognition_msgs/msg/detail/object_information__type_support.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/object_recognition_msgs/srv/get_object_information__type_support.cpp.o[0m
+[ 61%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/object_recognition_msgs/msg/detail/dds_fastrtps/object_type__type_support.cpp.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/object_recognition_msgs/msg/detail/recognized_object_array__type_support_c.cpp.o[0m
+[ 63%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/object_recognition_msgs/msg/detail/object_type__type_support.cpp.o[0m
+[ 64%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/object_recognition_msgs/msg/detail/dds_fastrtps/recognized_object__type_support.cpp.o[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/object_recognition_msgs/action/object_recognition__type_support.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/object_recognition_msgs/msg/detail/recognized_object__type_support.cpp.o[0m
+[ 67%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/object_recognition_msgs/msg/detail/table__type_support_c.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/object_recognition_msgs/msg/detail/recognized_object_array__type_support.cpp.o[0m
+[ 69%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/object_recognition_msgs/msg/detail/dds_fastrtps/recognized_object_array__type_support.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/object_recognition_msgs/msg/detail/table_array__type_support_c.cpp.o[0m
+[ 71%] [32m[1mLinking CXX shared library libobject_recognition_msgs__rosidl_typesupport_cpp.so[0m
+[ 71%] Built target object_recognition_msgs__rosidl_typesupport_cpp
+[ 72%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/object_recognition_msgs/srv/detail/get_object_information__type_support_c.cpp.o[0m
+[ 73%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/object_recognition_msgs/action/detail/object_recognition__type_support_c.cpp.o[0m
+[ 74%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/object_recognition_msgs/msg/detail/table__type_support.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/object_recognition_msgs/msg/detail/dds_fastrtps/table__type_support.cpp.o[0m
+[ 76%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/object_recognition_msgs/msg/detail/table_array__type_support.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/object_recognition_msgs/msg/detail/dds_fastrtps/table_array__type_support.cpp.o[0m
+[ 78%] [32m[1mLinking CXX shared library libobject_recognition_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[ 79%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/object_recognition_msgs/srv/detail/dds_fastrtps/get_object_information__type_support.cpp.o[0m
+[ 79%] Built target object_recognition_msgs__rosidl_typesupport_fastrtps_c
+[ 80%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/object_recognition_msgs/srv/detail/get_object_information__type_support.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/object_recognition_msgs/action/detail/object_recognition__type_support.cpp.o[0m
+[ 82%] [32mBuilding CXX object CMakeFiles/object_recognition_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/object_recognition_msgs/action/detail/dds_fastrtps/object_recognition__type_support.cpp.o[0m
+[ 83%] [32m[1mLinking CXX shared library libobject_recognition_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[ 83%] Built target object_recognition_msgs__rosidl_typesupport_introspection_cpp
+[ 84%] [32m[1mLinking CXX shared library libobject_recognition_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[ 84%] Built target object_recognition_msgs__rosidl_typesupport_fastrtps_cpp
+[ 84%] Built target object_recognition_msgs
+[ 85%] [34m[1mGenerating Python code for ROS interfaces[0m
+[ 85%] Built target object_recognition_msgs__py
+[ 87%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_py.dir/rosidl_generator_py/object_recognition_msgs/msg/_recognized_object_array_s.c.o[0m
+[ 87%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_py.dir/rosidl_generator_py/object_recognition_msgs/msg/_recognized_object_s.c.o[0m
+[ 88%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_py.dir/rosidl_generator_py/object_recognition_msgs/msg/_object_information_s.c.o[0m
+[ 89%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_py.dir/rosidl_generator_py/object_recognition_msgs/msg/_object_type_s.c.o[0m
+[ 90%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_py.dir/rosidl_generator_py/object_recognition_msgs/msg/_table_s.c.o[0m
+[ 91%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_py.dir/rosidl_generator_py/object_recognition_msgs/msg/_table_array_s.c.o[0m
+[ 92%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_py.dir/rosidl_generator_py/object_recognition_msgs/srv/_get_object_information_s.c.o[0m
+[ 93%] [32mBuilding C object CMakeFiles/object_recognition_msgs__rosidl_generator_py.dir/rosidl_generator_py/object_recognition_msgs/action/_object_recognition_s.c.o[0m
+[ 94%] [32m[1mLinking C shared library libobject_recognition_msgs__rosidl_generator_py.so[0m
+[ 94%] Built target object_recognition_msgs__rosidl_generator_py
+[ 96%] [32mBuilding C object CMakeFiles/object_recognition_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/object_recognition_msgs/_object_recognition_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[ 96%] [32mBuilding C object CMakeFiles/object_recognition_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/object_recognition_msgs/_object_recognition_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 97%] [32mBuilding C object CMakeFiles/object_recognition_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/object_recognition_msgs/_object_recognition_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 98%] [32m[1mLinking C shared module rosidl_generator_py/object_recognition_msgs/object_recognition_msgs_s__rosidl_typesupport_c.so[0m
+[ 99%] [32m[1mLinking C shared module rosidl_generator_py/object_recognition_msgs/object_recognition_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[100%] [32m[1mLinking C shared module rosidl_generator_py/object_recognition_msgs/object_recognition_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[100%] Built target object_recognition_msgs_s__rosidl_typesupport_c
+[100%] Built target object_recognition_msgs_s__rosidl_typesupport_introspection_c
+[100%] Built target object_recognition_msgs_s__rosidl_typesupport_fastrtps_c
+-- Install configuration: ""
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/ament_index/resource_index/rosidl_interfaces/object_recognition_msgs
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/ObjectInformation.json
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/ObjectType.json
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/RecognizedObject.json
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/RecognizedObjectArray.json
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/Table.json
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/TableArray.json
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/srv/GetObjectInformation.json
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/action/ObjectRecognition.json
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/recognized_object_array.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__type_support.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__description.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__struct.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__struct.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__functions.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__struct.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__functions.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__functions.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__type_support.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__description.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__struct.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__functions.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__functions.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__functions.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__description.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__type_support.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__struct.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__functions.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__functions.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__description.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__type_support.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__type_support.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__description.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__functions.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__functions.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__description.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__struct.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__functions.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__functions.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__type_support.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/recognized_object.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/object_information.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/table.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/object_type.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/table_array.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/get_object_information.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__type_support.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__description.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__struct.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__functions.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__functions.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/object_recognition.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__type_support.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__description.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__functions.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__functions.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__struct.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/environment/library_path.sh
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/environment/library_path.dsv
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_generator_c.so
+-- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__rosidl_typesupport_introspection_c.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__rosidl_typesupport_introspection_c.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__rosidl_typesupport_introspection_c.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__rosidl_typesupport_introspection_c.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__rosidl_typesupport_introspection_c.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__rosidl_typesupport_introspection_c.h
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__rosidl_typesupport_introspection_c.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__type_support.c
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__rosidl_typesupport_introspection_c.h
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__type_support.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/recognized_object.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/table_array.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/recognized_object_array.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__struct.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__builder.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__type_support.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__builder.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__type_support.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__traits.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__builder.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__struct.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__struct.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__struct.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__traits.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__type_support.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__builder.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__builder.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__type_support.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__traits.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__type_support.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__traits.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__traits.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__struct.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__type_support.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__builder.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__struct.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__traits.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/table.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/object_information.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/object_type.hpp
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/get_object_information.hpp
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__builder.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__type_support.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__traits.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__struct.hpp
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/object_recognition.hpp
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__traits.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__type_support.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__struct.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__builder.hpp
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/dds_fastrtps
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/dds_fastrtps
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/dds_fastrtps
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_typesupport_fastrtps_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__type_support.cpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__type_support.cpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object_array__type_support.cpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_information__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__type_support.cpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/recognized_object__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table_array__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__type_support.cpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/table__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__type_support.cpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/msg/detail/object_type__rosidl_typesupport_introspection_cpp.hpp
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__type_support.cpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/srv/detail/get_object_information__rosidl_typesupport_introspection_cpp.hpp
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action
+-- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__type_support.cpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/include/object_recognition_msgs/object_recognition_msgs/action/detail/object_recognition__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_typesupport_introspection_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_typesupport_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_typesupport_cpp.so" to ""
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/environment/pythonpath.sh
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/environment/pythonpath.dsv
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs-2.0.0-py3.12.egg-info
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs-2.0.0-py3.12.egg-info/SOURCES.txt
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs-2.0.0-py3.12.egg-info/top_level.txt
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs-2.0.0-py3.12.egg-info/PKG-INFO
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs-2.0.0-py3.12.egg-info/dependency_links.txt
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/__init__.py
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/_object_recognition_msgs_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/__init__.py
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_recognized_object.py
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_table_array_s.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_object_type_s.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_object_type.py
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_object_information_s.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_table.py
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_table_s.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_recognized_object_array_s.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_object_information.py
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_recognized_object_array.py
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_table_array.py
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_recognized_object_s.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/object_recognition_msgs_s__rosidl_typesupport_fastrtps_c.so
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/object_recognition_msgs_s__rosidl_typesupport_introspection_c.so
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/object_recognition_msgs_s__rosidl_typesupport_c.so
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/srv
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/srv/__init__.py
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/srv/_get_object_information.py
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/srv/_get_object_information_s.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/_object_recognition_msgs_s.ep.rosidl_typesupport_c.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/_object_recognition_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/action
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/action/__init__.py
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/action/_object_recognition.py
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/action/_object_recognition_s.c
+Listing '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs'...
+Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/__init__.py'...
+Listing '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/action'...
+Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/action/__init__.py'...
+Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/action/_object_recognition.py'...
+Listing '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg'...
+Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/__init__.py'...
+Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_object_information.py'...
+Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_object_type.py'...
+Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_recognized_object.py'...
+Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_recognized_object_array.py'...
+Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_table.py'...
+Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/msg/_table_array.py'...
+Listing '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/srv'...
+Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/srv/__init__.py'...
+Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/srv/_get_object_information.py'...
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/object_recognition_msgs_s__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/object_recognition_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/object_recognition_msgs_s__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/object_recognition_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/object_recognition_msgs_s__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages/object_recognition_msgs/object_recognition_msgs_s__rosidl_typesupport_c.so" to ""
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_generator_py.so
+-- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/libobject_recognition_msgs__rosidl_generator_py.so" to ""
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/ObjectInformation.idl
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/ObjectType.idl
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/RecognizedObject.idl
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/RecognizedObjectArray.idl
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/Table.idl
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/TableArray.idl
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/srv/GetObjectInformation.idl
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/action/ObjectRecognition.idl
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/ObjectInformation.msg
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/ObjectType.msg
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/RecognizedObject.msg
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/RecognizedObjectArray.msg
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/Table.msg
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/msg/TableArray.msg
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/srv/GetObjectInformation.srv
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/action/ObjectRecognition.action
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/ament_index/resource_index/package_run_dependencies/object_recognition_msgs
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/ament_index/resource_index/parent_prefix_path/object_recognition_msgs
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/environment/ament_prefix_path.sh
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/environment/ament_prefix_path.dsv
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/environment/path.sh
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/environment/path.dsv
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/local_setup.bash
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/local_setup.sh
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/local_setup.zsh
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/local_setup.dsv
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/package.dsv
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/ament_index/resource_index/packages/object_recognition_msgs
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/export_object_recognition_msgs__rosidl_generator_cExport.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/export_object_recognition_msgs__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/export_object_recognition_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/export_object_recognition_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/object_recognition_msgs__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/object_recognition_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/object_recognition_msgs__rosidl_typesupport_cExport.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/object_recognition_msgs__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/export_object_recognition_msgs__rosidl_generator_cppExport.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/export_object_recognition_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/export_object_recognition_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/object_recognition_msgs__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/object_recognition_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/object_recognition_msgs__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/object_recognition_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/export_object_recognition_msgs__rosidl_generator_pyExport.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/export_object_recognition_msgs__rosidl_generator_pyExport-noconfig.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/rosidl_cmake-extras.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/object_recognition_msgsConfig.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/cmake/object_recognition_msgsConfig-version.cmake
+-- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/package.xml

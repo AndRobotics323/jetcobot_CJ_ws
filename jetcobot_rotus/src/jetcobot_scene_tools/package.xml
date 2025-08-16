@@ -1,0 +1,14 @@
+<package format="3">
+  <name>jetcobot_scene_tools</name>
+  <version>0.0.1</version>
+  <description>Add scene objects and compute IK.</description>
+  <maintainer email="minsu@example.com">minsu</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>moveit_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>shape_msgs</exec_depend>
+  <exec_depend>builtin_interfaces</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+</package>

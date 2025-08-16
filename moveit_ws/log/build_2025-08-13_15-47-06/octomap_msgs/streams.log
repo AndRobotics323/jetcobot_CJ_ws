@@ -1,0 +1,350 @@
+[0.032s] Invoking command in '/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jetcobot/CJ_ws/moveit_ws/src/octomap_msgs -DCMAKE_INSTALL_PREFIX=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs
+[0.161s] -- The C compiler identification is GNU 13.3.0
+[0.287s] -- The CXX compiler identification is GNU 13.3.0
+[0.322s] -- Detecting C compiler ABI info
+[0.518s] -- Detecting C compiler ABI info - done
+[0.534s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.534s] -- Detecting C compile features
+[0.535s] -- Detecting C compile features - done
+[0.550s] -- Detecting CXX compiler ABI info
+[0.764s] -- Detecting CXX compiler ABI info - done
+[0.780s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.780s] -- Detecting CXX compile features
+[0.781s] -- Detecting CXX compile features - done
+[0.788s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.083s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.324s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.338s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.447s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.536s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.544s] -- Found std_msgs: 5.3.5 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.609s] -- Found geometry_msgs: 5.3.5 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[2.832s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[3.784s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.032s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.039s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[5.283s] -- Found PythonExtra: /usr/bin/python3  
+[6.212s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[6.326s] -- Configuring done (6.3s)
+[6.409s] -- Generating done (0.1s)
+[6.437s] -- Build files have been written to: /home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs
+[6.463s] Invoked command in '/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jetcobot/CJ_ws/moveit_ws/src/octomap_msgs -DCMAKE_INSTALL_PREFIX=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs
+[6.466s] Invoking command in '/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs -- -j4 -l4
+[6.611s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[6.646s] [  1%] Built target ament_cmake_python_copy_octomap_msgs
+[7.085s] running egg_info
+[7.088s] creating octomap_msgs.egg-info
+[7.149s] writing octomap_msgs.egg-info/PKG-INFO
+[7.150s] writing dependency_links to octomap_msgs.egg-info/dependency_links.txt
+[7.151s] writing top-level names to octomap_msgs.egg-info/top_level.txt
+[7.153s] writing manifest file 'octomap_msgs.egg-info/SOURCES.txt'
+[7.262s] [  1%] Built target octomap_msgs__rosidl_generator_type_description
+[7.311s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[7.322s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[7.334s] reading manifest file 'octomap_msgs.egg-info/SOURCES.txt'
+[7.338s] writing manifest file 'octomap_msgs.egg-info/SOURCES.txt'
+[7.482s] [  4%] Built target ament_cmake_python_build_octomap_msgs_egg
+[8.636s] [  4%] Built target octomap_msgs__cpp
+[8.878s] [  6%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/msg/detail/octomap__description.c.o[0m
+[8.883s] [  7%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/msg/detail/octomap__type_support.c.o[0m
+[8.898s] [  9%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/msg/detail/octomap__functions.c.o[0m
+[8.898s] [ 10%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/msg/detail/octomap_with_pose__description.c.o[0m
+[8.998s] [ 12%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/msg/detail/octomap_with_pose__functions.c.o[0m
+[9.067s] [ 14%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/msg/detail/octomap_with_pose__type_support.c.o[0m
+[9.176s] [ 15%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/srv/detail/bounding_box_query__description.c.o[0m
+[9.178s] [ 17%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/srv/detail/bounding_box_query__functions.c.o[0m
+[9.184s] [ 18%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/srv/detail/bounding_box_query__type_support.c.o[0m
+[9.275s] [ 20%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/srv/detail/get_octomap__description.c.o[0m
+[9.368s] [ 21%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/srv/detail/get_octomap__functions.c.o[0m
+[9.376s] [ 23%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/srv/detail/get_octomap__type_support.c.o[0m
+[9.580s] [ 25%] [32m[1mLinking C shared library liboctomap_msgs__rosidl_generator_c.so[0m
+[9.687s] [ 25%] Built target octomap_msgs__rosidl_generator_c
+[9.713s] [ 26%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[9.732s] [ 28%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[9.740s] [ 29%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[9.743s] [ 31%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[10.736s] [ 32%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/octomap_msgs/msg/octomap__type_support.cpp.o[0m
+[10.881s] [ 34%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/octomap_msgs/msg/octomap_with_pose__type_support.cpp.o[0m
+[11.045s] [ 35%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/octomap_msgs/srv/bounding_box_query__type_support.cpp.o[0m
+[11.299s] [ 37%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/octomap_msgs/srv/get_octomap__type_support.cpp.o[0m
+[11.522s] [ 39%] [32m[1mLinking CXX shared library liboctomap_msgs__rosidl_typesupport_c.so[0m
+[11.651s] [ 40%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/octomap_msgs/msg/octomap__type_support.cpp.o[0m
+[11.723s] [ 40%] Built target octomap_msgs__rosidl_typesupport_c
+[11.766s] [ 43%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/octomap_msgs/msg/detail/octomap__type_support.c.o[0m
+[11.768s] [ 43%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[11.967s] [ 45%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/octomap_msgs/msg/detail/octomap__type_support_c.cpp.o[0m
+[12.022s] [ 46%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/octomap_msgs/msg/detail/octomap_with_pose__type_support.c.o[0m
+[12.256s] [ 48%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/octomap_msgs/srv/detail/bounding_box_query__type_support.c.o[0m
+[12.460s] [ 50%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/octomap_msgs/srv/detail/get_octomap__type_support.c.o[0m
+[12.644s] [ 51%] [32m[1mLinking C shared library liboctomap_msgs__rosidl_typesupport_introspection_c.so[0m
+[12.957s] [ 51%] Built target octomap_msgs__rosidl_typesupport_introspection_c
+[13.008s] [ 53%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[13.284s] [ 54%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/octomap_msgs/msg/octomap_with_pose__type_support.cpp.o[0m
+[14.194s] [ 56%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/octomap_msgs/msg/detail/octomap_with_pose__type_support_c.cpp.o[0m
+[14.369s] [ 57%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/octomap_msgs/msg/detail/dds_fastrtps/octomap__type_support.cpp.o[0m
+[14.600s] [ 59%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/octomap_msgs/srv/bounding_box_query__type_support.cpp.o[0m
+[14.782s] [ 60%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/octomap_msgs/msg/detail/octomap__type_support.cpp.o[0m
+[15.684s] [ 62%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/octomap_msgs/srv/get_octomap__type_support.cpp.o[0m
+[16.214s] [ 64%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/octomap_msgs/msg/detail/dds_fastrtps/octomap_with_pose__type_support.cpp.o[0m
+[16.484s] [ 65%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/octomap_msgs/srv/detail/bounding_box_query__type_support_c.cpp.o[0m
+[16.916s] [ 67%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/octomap_msgs/msg/detail/octomap_with_pose__type_support.cpp.o[0m
+[18.496s] [ 68%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/octomap_msgs/srv/detail/dds_fastrtps/bounding_box_query__type_support.cpp.o[0m
+[18.571s] [ 70%] [32m[1mLinking CXX shared library liboctomap_msgs__rosidl_typesupport_cpp.so[0m
+[18.807s] [ 71%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/octomap_msgs/srv/detail/bounding_box_query__type_support.cpp.o[0m
+[18.966s] [ 71%] Built target octomap_msgs__rosidl_typesupport_cpp
+[19.003s] [ 73%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/octomap_msgs/srv/detail/get_octomap__type_support.cpp.o[0m
+[19.398s] [ 75%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/octomap_msgs/srv/detail/get_octomap__type_support_c.cpp.o[0m
+[20.597s] [ 76%] [32m[1mLinking CXX shared library liboctomap_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[20.995s] [ 78%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/octomap_msgs/srv/detail/dds_fastrtps/get_octomap__type_support.cpp.o[0m
+[21.131s] [ 78%] Built target octomap_msgs__rosidl_typesupport_fastrtps_c
+[21.757s] [ 79%] [32m[1mLinking CXX shared library liboctomap_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[22.175s] [ 79%] Built target octomap_msgs__rosidl_typesupport_introspection_cpp
+[23.218s] [ 81%] [32m[1mLinking CXX shared library liboctomap_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[23.592s] [ 81%] Built target octomap_msgs__rosidl_typesupport_fastrtps_cpp
+[23.695s] [ 81%] Built target octomap_msgs
+[23.768s] [ 82%] [34m[1mGenerating Python code for ROS interfaces[0m
+[26.046s] [ 82%] Built target octomap_msgs__py
+[26.155s] [ 84%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_py.dir/rosidl_generator_py/octomap_msgs/msg/_octomap_with_pose_s.c.o[0m
+[26.157s] [ 85%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_py.dir/rosidl_generator_py/octomap_msgs/msg/_octomap_s.c.o[0m
+[26.164s] [ 87%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_py.dir/rosidl_generator_py/octomap_msgs/srv/_bounding_box_query_s.c.o[0m
+[26.169s] [ 89%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_py.dir/rosidl_generator_py/octomap_msgs/srv/_get_octomap_s.c.o[0m
+[27.086s] [ 90%] [32m[1mLinking C shared library liboctomap_msgs__rosidl_generator_py.so[0m
+[27.344s] [ 90%] Built target octomap_msgs__rosidl_generator_py
+[27.442s] [ 92%] [32mBuilding C object CMakeFiles/octomap_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[27.452s] [ 93%] [32mBuilding C object CMakeFiles/octomap_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[27.478s] [ 95%] [32mBuilding C object CMakeFiles/octomap_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[27.867s] [ 96%] [32m[1mLinking C shared module rosidl_generator_py/octomap_msgs/octomap_msgs_s__rosidl_typesupport_c.so[0m
+[28.016s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/octomap_msgs/octomap_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[28.035s] [ 98%] Built target octomap_msgs_s__rosidl_typesupport_c
+[28.206s] [100%] [32m[1mLinking C shared module rosidl_generator_py/octomap_msgs/octomap_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[28.208s] [100%] Built target octomap_msgs_s__rosidl_typesupport_fastrtps_c
+[28.396s] [100%] Built target octomap_msgs_s__rosidl_typesupport_introspection_c
+[28.475s] Invoked command in '/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs -- -j4 -l4
+[28.533s] Invoking command in '/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs
+[28.584s] -- Install configuration: ""
+[28.589s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/ament_index/resource_index/rosidl_interfaces/octomap_msgs
+[28.590s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/msg/Octomap.json
+[28.590s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/msg/OctomapWithPose.json
+[28.591s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/srv/BoundingBoxQuery.json
+[28.596s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/srv/GetOctomap.json
+[28.596s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[28.596s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg
+[28.596s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/octomap_with_pose.h
+[28.597s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail
+[28.598s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__functions.h
+[28.603s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__functions.c
+[28.603s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__functions.c
+[28.603s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__description.c
+[28.603s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__type_support.c
+[28.603s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__functions.h
+[28.604s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__type_support.c
+[28.605s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__type_support.h
+[28.609s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__struct.h
+[28.610s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__description.c
+[28.610s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__type_support.h
+[28.610s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__struct.h
+[28.610s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_generator_c__visibility_control.h
+[28.611s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/octomap.h
+[28.612s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv
+[28.613s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail
+[28.614s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__functions.h
+[28.619s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__type_support.h
+[28.619s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__functions.c
+[28.619s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__type_support.h
+[28.620s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__description.c
+[28.620s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__struct.h
+[28.625s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__type_support.c
+[28.625s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__type_support.c
+[28.626s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__description.c
+[28.626s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__functions.h
+[28.626s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__struct.h
+[28.626s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__functions.c
+[28.628s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/get_octomap.h
+[28.628s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/bounding_box_query.h
+[28.628s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/environment/library_path.sh
+[28.629s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/environment/library_path.dsv
+[28.635s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_generator_c.so
+[28.635s] -- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_generator_c.so" to ""
+[28.635s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[28.636s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg
+[28.636s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[28.639s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail
+[28.640s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__rosidl_typesupport_fastrtps_c.h
+[28.641s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__rosidl_typesupport_fastrtps_c.h
+[28.641s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv
+[28.641s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail
+[28.642s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__rosidl_typesupport_fastrtps_c.h
+[28.646s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__rosidl_typesupport_fastrtps_c.h
+[28.646s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_fastrtps_c.so
+[28.646s] -- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[28.650s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[28.651s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg
+[28.651s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[28.651s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail
+[28.651s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__rosidl_typesupport_introspection_c.h
+[28.651s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__type_support.c
+[28.652s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__type_support.c
+[28.656s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__rosidl_typesupport_introspection_c.h
+[28.657s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv
+[28.659s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail
+[28.660s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__rosidl_typesupport_introspection_c.h
+[28.660s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__type_support.c
+[28.660s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__type_support.c
+[28.660s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__rosidl_typesupport_introspection_c.h
+[28.661s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_introspection_c.so
+[28.667s] -- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_introspection_c.so" to ""
+[28.667s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_c.so
+[28.673s] -- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_c.so" to ""
+[28.674s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[28.674s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg
+[28.674s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[28.674s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail
+[28.674s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__traits.hpp
+[28.674s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__struct.hpp
+[28.678s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__struct.hpp
+[28.679s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__type_support.hpp
+[28.683s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__traits.hpp
+[28.683s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__builder.hpp
+[28.684s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__builder.hpp
+[28.684s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__type_support.hpp
+[28.684s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/octomap.hpp
+[28.684s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/octomap_with_pose.hpp
+[28.684s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv
+[28.684s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/get_octomap.hpp
+[28.684s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/bounding_box_query.hpp
+[28.685s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail
+[28.685s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__builder.hpp
+[28.685s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__type_support.hpp
+[28.689s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__traits.hpp
+[28.690s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__traits.hpp
+[28.690s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__struct.hpp
+[28.690s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__type_support.hpp
+[28.691s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__builder.hpp
+[28.691s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__struct.hpp
+[28.695s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[28.695s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg
+[28.696s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[28.696s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail
+[28.696s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[28.696s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/dds_fastrtps
+[28.697s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__rosidl_typesupport_fastrtps_cpp.hpp
+[28.698s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv
+[28.699s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail
+[28.699s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__rosidl_typesupport_fastrtps_cpp.hpp
+[28.704s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__rosidl_typesupport_fastrtps_cpp.hpp
+[28.704s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/dds_fastrtps
+[28.704s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_fastrtps_cpp.so
+[28.707s] -- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[28.707s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[28.708s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg
+[28.708s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail
+[28.713s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__rosidl_typesupport_introspection_cpp.hpp
+[28.713s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__type_support.cpp
+[28.713s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__type_support.cpp
+[28.713s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__rosidl_typesupport_introspection_cpp.hpp
+[28.713s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv
+[28.714s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail
+[28.714s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__rosidl_typesupport_introspection_cpp.hpp
+[28.719s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__type_support.cpp
+[28.719s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__rosidl_typesupport_introspection_cpp.hpp
+[28.719s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__type_support.cpp
+[28.719s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_introspection_cpp.so
+[28.721s] -- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[28.725s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_cpp.so
+[28.726s] -- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_cpp.so" to ""
+[28.726s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/environment/pythonpath.sh
+[28.731s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/environment/pythonpath.dsv
+[28.732s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs-2.0.1-py3.12.egg-info
+[28.732s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs-2.0.1-py3.12.egg-info/SOURCES.txt
+[28.732s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs-2.0.1-py3.12.egg-info/top_level.txt
+[28.733s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs-2.0.1-py3.12.egg-info/PKG-INFO
+[28.734s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs-2.0.1-py3.12.egg-info/dependency_links.txt
+[28.739s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs
+[28.739s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[28.740s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[28.740s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/__init__.py
+[28.740s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/msg
+[28.740s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/msg/__init__.py
+[28.740s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/msg/_octomap_s.c
+[28.742s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/msg/_octomap_with_pose_s.c
+[28.742s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/msg/_octomap_with_pose.py
+[28.748s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/msg/_octomap.py
+[28.748s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/srv
+[28.748s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/srv/__init__.py
+[28.748s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/srv/_bounding_box_query_s.c
+[28.749s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/srv/_get_octomap.py
+[28.749s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/srv/_bounding_box_query.py
+[28.749s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/srv/_get_octomap_s.c
+[28.749s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_fastrtps_c.so
+[28.749s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_c.so
+[28.749s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_c.c
+[28.750s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_introspection_c.so
+[28.989s] Listing '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs'...
+[28.989s] Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/__init__.py'...
+[28.989s] Listing '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/msg'...
+[28.989s] Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/msg/__init__.py'...
+[28.990s] Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/msg/_octomap.py'...
+[28.990s] Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/msg/_octomap_with_pose.py'...
+[28.990s] Listing '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/srv'...
+[28.991s] Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/srv/__init__.py'...
+[28.992s] Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/srv/_bounding_box_query.py'...
+[28.993s] Compiling '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/srv/_get_octomap.py'...
+[29.064s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_fastrtps_c.so
+[29.064s] -- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+[29.064s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_introspection_c.so
+[29.069s] -- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+[29.072s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_c.so
+[29.073s] -- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_c.so" to ""
+[29.075s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_generator_py.so
+[29.078s] -- Set non-toolchain portion of runtime path of "/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/liboctomap_msgs__rosidl_generator_py.so" to ""
+[29.080s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/msg/Octomap.idl
+[29.080s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/msg/OctomapWithPose.idl
+[29.080s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/srv/BoundingBoxQuery.idl
+[29.081s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/srv/GetOctomap.idl
+[29.081s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/msg/Octomap.msg
+[29.081s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/msg/OctomapWithPose.msg
+[29.081s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/srv/BoundingBoxQuery.srv
+[29.082s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/srv/GetOctomap.srv
+[29.084s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs
+[29.084s] -- Up-to-date: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[29.084s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/include/octomap_msgs/octomap_msgs/conversions.h
+[29.084s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/ament_index/resource_index/package_run_dependencies/octomap_msgs
+[29.085s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/ament_index/resource_index/parent_prefix_path/octomap_msgs
+[29.086s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/environment/ament_prefix_path.sh
+[29.090s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/environment/ament_prefix_path.dsv
+[29.090s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/environment/path.sh
+[29.090s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/environment/path.dsv
+[29.090s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/local_setup.bash
+[29.090s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/local_setup.sh
+[29.090s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/local_setup.zsh
+[29.091s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/local_setup.dsv
+[29.091s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/package.dsv
+[29.092s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/ament_index/resource_index/packages/octomap_msgs
+[29.093s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_cExport.cmake
+[29.093s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_cExport-noconfig.cmake
+[29.097s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[29.097s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[29.097s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_introspection_cExport.cmake
+[29.099s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[29.099s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_cExport.cmake
+[29.099s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[29.099s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_cppExport.cmake
+[29.099s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[29.101s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[29.101s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[29.102s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[29.102s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_cppExport.cmake
+[29.102s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[29.103s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_pyExport.cmake
+[29.103s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_pyExport-noconfig.cmake
+[29.103s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/rosidl_cmake-extras.cmake
+[29.103s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[29.104s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[29.109s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[29.109s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[29.109s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[29.109s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[29.112s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgsConfig.cmake
+[29.112s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgsConfig-version.cmake
+[29.113s] -- Installing: /home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/package.xml
+[29.123s] Invoked command in '/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs

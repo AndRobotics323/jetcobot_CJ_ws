@@ -1,0 +1,6 @@
+[0.031s] Invoking command in '/home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description -- -j4 -l4
+[0.162s] [0mCMake Error: The current CMakeCache.txt directory /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description/CMakeCache.txt is different than the directory /home/addinedu/jetcobot_rotus/build/jetcobot_description where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[0.196s] [0mCMake Error: The source directory "/home/addinedu/jetcobot_rotus/src/jetcobot_description" does not exist.
+[0.196s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.207s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1
+[0.396s] Invoked command in '/home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jetcobot/CJ_ws/jetcobot_rotus/build/jetcobot_description -- -j4 -l4

@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-63afea9e012c9b6bad01.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "object_recognition_msgs__py",
+					"jsonFile" : "directory-object_recognition_msgs__py-531b02e8b41de4c7f10e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs/object_recognition_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "object_recognition_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_object_recognition_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_object_recognition_msgs_egg-2d56c5ad53229abfff2b.json",
+					"name" : "ament_cmake_python_build_object_recognition_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_object_recognition_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_object_recognition_msgs-e1b1ba259952c4f2d3c9.json",
+					"name" : "ament_cmake_python_copy_object_recognition_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs-4ffd2e58ca8d842a072b.json",
+					"name" : "object_recognition_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs__cpp-7979fa5ed3d9c3ca2630.json",
+					"name" : "object_recognition_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "object_recognition_msgs__py::@1739a45b469a4adf97f1",
+					"jsonFile" : "target-object_recognition_msgs__py-777a5b6c1bd2245904f9.json",
+					"name" : "object_recognition_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs__rosidl_generator_c-72a5f184796e2b4fc934.json",
+					"name" : "object_recognition_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs__rosidl_generator_py-d042516e102f28c9d6d6.json",
+					"name" : "object_recognition_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs__rosidl_generator_type_description-1187155e1f0133024e37.json",
+					"name" : "object_recognition_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs__rosidl_typesupport_c-08971675b0789d1fe71e.json",
+					"name" : "object_recognition_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs__rosidl_typesupport_cpp-74f03ed6b98838621c3f.json",
+					"name" : "object_recognition_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs__rosidl_typesupport_fastrtps_c-40d325390eb75f7903b7.json",
+					"name" : "object_recognition_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs__rosidl_typesupport_fastrtps_cpp-4cfa52fde805e8e0ea71.json",
+					"name" : "object_recognition_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs__rosidl_typesupport_introspection_c-f0eb5dbcabf5f7f4fb6a.json",
+					"name" : "object_recognition_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs__rosidl_typesupport_introspection_cpp-ee258e6b38651433e2eb.json",
+					"name" : "object_recognition_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs_s__rosidl_typesupport_c-5c29c83a112ef3f6cfff.json",
+					"name" : "object_recognition_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs_s__rosidl_typesupport_fastrtps_c-3ff61577aa8ad9ea4117.json",
+					"name" : "object_recognition_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs_s__rosidl_typesupport_introspection_c-6d7b07ee838a770dce9f.json",
+					"name" : "object_recognition_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_recognition_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_recognition_msgs_uninstall-75e2ab7b3dd573544655.json",
+					"name" : "object_recognition_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-bb6152a0d074185e528f.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs",
+		"source" : "/home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

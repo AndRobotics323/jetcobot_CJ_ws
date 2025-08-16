@@ -1,0 +1,323 @@
+[0.155s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.155s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff97f42270>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff97f41e50>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff97f41e50>>, mixin_verb=('build',))
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.212s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jetcobot/CJ_ws/moveit_ws'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_msgs) by extension 'ignore'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_msgs) by extension 'ignore_ament_install'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_msgs) by extensions ['colcon_pkg']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_msgs) by extension 'colcon_pkg'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_msgs) by extensions ['colcon_meta']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_msgs) by extension 'colcon_meta'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_msgs) by extensions ['ros']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_msgs) by extension 'ros'
+[0.256s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveit_msgs' with type 'ros.ament_cmake' and name 'moveit_msgs'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/object_recognition_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/object_recognition_msgs) by extension 'ignore'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/object_recognition_msgs) by extension 'ignore_ament_install'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/object_recognition_msgs) by extensions ['colcon_pkg']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/object_recognition_msgs) by extension 'colcon_pkg'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/object_recognition_msgs) by extensions ['colcon_meta']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/object_recognition_msgs) by extension 'colcon_meta'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/object_recognition_msgs) by extensions ['ros']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/object_recognition_msgs) by extension 'ros'
+[0.257s] DEBUG:colcon.colcon_core.package_identification:Package 'src/object_recognition_msgs' with type 'ros.ament_cmake' and name 'object_recognition_msgs'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/octomap_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/octomap_msgs) by extension 'ignore'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/octomap_msgs) by extension 'ignore_ament_install'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/octomap_msgs) by extensions ['colcon_pkg']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/octomap_msgs) by extension 'colcon_pkg'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/octomap_msgs) by extensions ['colcon_meta']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/octomap_msgs) by extension 'colcon_meta'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/octomap_msgs) by extensions ['ros']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/octomap_msgs) by extension 'ros'
+[0.259s] DEBUG:colcon.colcon_core.package_identification:Package 'src/octomap_msgs' with type 'ros.ament_cmake' and name 'octomap_msgs'
+[0.259s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.259s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.259s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.259s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.259s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.282s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.282s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.285s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install
+[0.287s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 379 installed packages in /opt/ros/jazzy
+[0.290s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'object_recognition_msgs' build argument 'cmake_args' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'object_recognition_msgs' build argument 'cmake_target' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'object_recognition_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'object_recognition_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'object_recognition_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'object_recognition_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'object_recognition_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'object_recognition_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'object_recognition_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.364s] DEBUG:colcon.colcon_core.verb:Building package 'object_recognition_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs', 'merge_install': False, 'path': '/home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'octomap_msgs' build argument 'cmake_args' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'octomap_msgs' build argument 'cmake_target' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'octomap_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'octomap_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'octomap_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'octomap_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'octomap_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'octomap_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'octomap_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.365s] DEBUG:colcon.colcon_core.verb:Building package 'octomap_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs', 'merge_install': False, 'path': '/home/jetcobot/CJ_ws/moveit_ws/src/octomap_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'moveit_msgs' build argument 'cmake_args' from command line to 'None'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'moveit_msgs' build argument 'cmake_target' from command line to 'None'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'moveit_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'moveit_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'moveit_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'moveit_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'moveit_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'moveit_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'moveit_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.365s] DEBUG:colcon.colcon_core.verb:Building package 'moveit_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetcobot/CJ_ws/moveit_ws/build/moveit_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs', 'merge_install': False, 'path': '/home/jetcobot/CJ_ws/moveit_ws/src/moveit_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.365s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.366s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.367s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs' with build type 'ament_cmake'
+[0.367s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs'
+[0.372s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.372s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.372s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.380s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jetcobot/CJ_ws/moveit_ws/src/octomap_msgs' with build type 'ament_cmake'
+[0.380s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jetcobot/CJ_ws/moveit_ws/src/octomap_msgs'
+[0.381s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.381s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.400s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs -DCMAKE_INSTALL_PREFIX=/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs
+[0.414s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jetcobot/CJ_ws/moveit_ws/src/octomap_msgs -DCMAKE_INSTALL_PREFIX=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs
+[6.845s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jetcobot/CJ_ws/moveit_ws/src/octomap_msgs -DCMAKE_INSTALL_PREFIX=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs
+[6.848s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs -- -j4 -l4
+[7.386s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jetcobot/CJ_ws/moveit_ws/src/object_recognition_msgs -DCMAKE_INSTALL_PREFIX=/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs
+[7.387s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs -- -j4 -l4
+[28.858s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs -- -j4 -l4
+[28.915s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs
+[29.502s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(octomap_msgs)
+[29.505s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs
+[29.512s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs' for CMake module files
+[29.517s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs' for CMake config files
+[29.518s] Level 1:colcon.colcon_core.shell:create_environment_hook('octomap_msgs', 'cmake_prefix_path')
+[29.519s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/cmake_prefix_path.ps1'
+[29.523s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/cmake_prefix_path.dsv'
+[29.524s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/cmake_prefix_path.sh'
+[29.526s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib'
+[29.526s] Level 1:colcon.colcon_core.shell:create_environment_hook('octomap_msgs', 'ld_library_path_lib')
+[29.527s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/ld_library_path_lib.ps1'
+[29.528s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/ld_library_path_lib.dsv'
+[29.529s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/ld_library_path_lib.sh'
+[29.529s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/bin'
+[29.530s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/pkgconfig/octomap_msgs.pc'
+[29.530s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages'
+[29.531s] Level 1:colcon.colcon_core.shell:create_environment_hook('octomap_msgs', 'pythonpath')
+[29.531s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/pythonpath.ps1'
+[29.532s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/pythonpath.dsv'
+[29.533s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/pythonpath.sh'
+[29.534s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/bin'
+[29.535s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/package.ps1'
+[29.537s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/package.dsv'
+[29.538s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/package.sh'
+[29.540s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/package.bash'
+[29.542s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/package.zsh'
+[29.543s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/colcon-core/packages/octomap_msgs)
+[29.544s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(octomap_msgs)
+[29.545s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs' for CMake module files
+[29.548s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs' for CMake config files
+[29.550s] Level 1:colcon.colcon_core.shell:create_environment_hook('octomap_msgs', 'cmake_prefix_path')
+[29.550s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/cmake_prefix_path.ps1'
+[29.552s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/cmake_prefix_path.dsv'
+[29.553s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/cmake_prefix_path.sh'
+[29.555s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib'
+[29.555s] Level 1:colcon.colcon_core.shell:create_environment_hook('octomap_msgs', 'ld_library_path_lib')
+[29.556s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/ld_library_path_lib.ps1'
+[29.557s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/ld_library_path_lib.dsv'
+[29.558s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/ld_library_path_lib.sh'
+[29.559s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/bin'
+[29.559s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/pkgconfig/octomap_msgs.pc'
+[29.560s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages'
+[29.560s] Level 1:colcon.colcon_core.shell:create_environment_hook('octomap_msgs', 'pythonpath')
+[29.561s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/pythonpath.ps1'
+[29.688s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/pythonpath.dsv'
+[29.692s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/hook/pythonpath.sh'
+[29.694s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/bin'
+[29.694s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/package.ps1'
+[29.699s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/package.dsv'
+[29.700s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/package.sh'
+[29.703s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/package.bash'
+[29.705s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/octomap_msgs/package.zsh'
+[29.705s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/share/colcon-core/packages/octomap_msgs)
+[41.394s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs -- -j4 -l4
+[41.397s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs
+[41.594s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(object_recognition_msgs)
+[41.594s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs' for CMake module files
+[41.595s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/jetcobot/CJ_ws/moveit_ws/build/object_recognition_msgs
+[41.595s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs' for CMake config files
+[41.596s] Level 1:colcon.colcon_core.shell:create_environment_hook('object_recognition_msgs', 'cmake_prefix_path')
+[41.596s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/cmake_prefix_path.ps1'
+[41.597s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/cmake_prefix_path.dsv'
+[41.597s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/cmake_prefix_path.sh'
+[41.598s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib'
+[41.598s] Level 1:colcon.colcon_core.shell:create_environment_hook('object_recognition_msgs', 'ld_library_path_lib')
+[41.598s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/ld_library_path_lib.ps1'
+[41.599s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/ld_library_path_lib.dsv'
+[41.599s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/ld_library_path_lib.sh'
+[41.600s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/bin'
+[41.600s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/pkgconfig/object_recognition_msgs.pc'
+[41.600s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages'
+[41.600s] Level 1:colcon.colcon_core.shell:create_environment_hook('object_recognition_msgs', 'pythonpath')
+[41.600s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/pythonpath.ps1'
+[41.601s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/pythonpath.dsv'
+[41.602s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/pythonpath.sh'
+[41.603s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/bin'
+[41.604s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/package.ps1'
+[41.605s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/package.dsv'
+[41.607s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/package.sh'
+[41.608s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/package.bash'
+[41.609s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/package.zsh'
+[41.609s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/colcon-core/packages/object_recognition_msgs)
+[41.610s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(object_recognition_msgs)
+[41.611s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs' for CMake module files
+[41.612s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs' for CMake config files
+[41.613s] Level 1:colcon.colcon_core.shell:create_environment_hook('object_recognition_msgs', 'cmake_prefix_path')
+[41.614s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/cmake_prefix_path.ps1'
+[41.615s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/cmake_prefix_path.dsv'
+[41.616s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/cmake_prefix_path.sh'
+[41.617s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib'
+[41.617s] Level 1:colcon.colcon_core.shell:create_environment_hook('object_recognition_msgs', 'ld_library_path_lib')
+[41.618s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/ld_library_path_lib.ps1'
+[41.619s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/ld_library_path_lib.dsv'
+[41.620s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/ld_library_path_lib.sh'
+[41.621s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/bin'
+[41.621s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/pkgconfig/object_recognition_msgs.pc'
+[41.621s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages'
+[41.621s] Level 1:colcon.colcon_core.shell:create_environment_hook('object_recognition_msgs', 'pythonpath')
+[41.622s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/pythonpath.ps1'
+[41.622s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/pythonpath.dsv'
+[41.623s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/hook/pythonpath.sh'
+[41.624s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/bin'
+[41.625s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/package.ps1'
+[41.627s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/package.dsv'
+[41.648s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/package.sh'
+[41.656s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/package.bash'
+[41.657s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/object_recognition_msgs/package.zsh'
+[41.658s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/share/colcon-core/packages/object_recognition_msgs)
+[41.659s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jetcobot/CJ_ws/moveit_ws/src/moveit_msgs' with build type 'ament_cmake'
+[41.659s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jetcobot/CJ_ws/moveit_ws/src/moveit_msgs'
+[41.659s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[41.659s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[41.698s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetcobot/CJ_ws/moveit_ws/build/moveit_msgs': AMENT_PREFIX_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/jetcobot/CJ_ws/moveit_ws/src/moveit_msgs -DCMAKE_INSTALL_PREFIX=/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs
+[49.387s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetcobot/CJ_ws/moveit_ws/build/moveit_msgs' returned '0': AMENT_PREFIX_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/jetcobot/CJ_ws/moveit_ws/src/moveit_msgs -DCMAKE_INSTALL_PREFIX=/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs
+[49.389s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetcobot/CJ_ws/moveit_ws/build/moveit_msgs': AMENT_PREFIX_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jetcobot/CJ_ws/moveit_ws/build/moveit_msgs -- -j4 -l4
+[342.781s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetcobot/CJ_ws/moveit_ws/build/moveit_msgs' returned '0': AMENT_PREFIX_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jetcobot/CJ_ws/moveit_ws/build/moveit_msgs -- -j4 -l4
+[342.784s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetcobot/CJ_ws/moveit_ws/build/moveit_msgs': AMENT_PREFIX_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jetcobot/CJ_ws/moveit_ws/build/moveit_msgs
+[343.784s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit_msgs)
+[343.784s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs' for CMake module files
+[343.785s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetcobot/CJ_ws/moveit_ws/build/moveit_msgs' returned '0': AMENT_PREFIX_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs:/home/jetcobot/CJ_ws/ros_ws/src/robocallee_fms/install/robocallee_fms:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jetcobot/CJ_ws/moveit_ws/install/octomap_msgs/lib/python3.12/site-packages:/home/jetcobot/CJ_ws/moveit_ws/install/object_recognition_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jetcobot/CJ_ws/moveit_ws/build/moveit_msgs
+[343.786s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs' for CMake config files
+[343.788s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_msgs', 'cmake_prefix_path')
+[343.789s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/cmake_prefix_path.ps1'
+[343.789s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/cmake_prefix_path.dsv'
+[343.790s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/cmake_prefix_path.sh'
+[343.790s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/lib'
+[343.791s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_msgs', 'ld_library_path_lib')
+[343.791s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/ld_library_path_lib.ps1'
+[343.791s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/ld_library_path_lib.dsv'
+[343.792s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/ld_library_path_lib.sh'
+[343.792s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/bin'
+[343.792s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/lib/pkgconfig/moveit_msgs.pc'
+[343.792s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/lib/python3.12/site-packages'
+[343.793s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_msgs', 'pythonpath')
+[343.793s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/pythonpath.ps1'
+[343.793s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/pythonpath.dsv'
+[343.794s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/pythonpath.sh'
+[343.794s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/bin'
+[343.794s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/package.ps1'
+[343.795s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/package.dsv'
+[343.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/package.sh'
+[343.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/package.bash'
+[343.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/package.zsh'
+[343.797s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/colcon-core/packages/moveit_msgs)
+[343.798s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit_msgs)
+[343.798s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs' for CMake module files
+[343.799s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs' for CMake config files
+[343.801s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_msgs', 'cmake_prefix_path')
+[343.801s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/cmake_prefix_path.ps1'
+[343.802s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/cmake_prefix_path.dsv'
+[343.803s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/cmake_prefix_path.sh'
+[343.804s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/lib'
+[343.804s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_msgs', 'ld_library_path_lib')
+[343.804s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/ld_library_path_lib.ps1'
+[343.804s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/ld_library_path_lib.dsv'
+[343.805s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/ld_library_path_lib.sh'
+[343.806s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/bin'
+[343.806s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/lib/pkgconfig/moveit_msgs.pc'
+[343.806s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/lib/python3.12/site-packages'
+[343.806s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_msgs', 'pythonpath')
+[343.807s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/pythonpath.ps1'
+[343.807s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/pythonpath.dsv'
+[343.808s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/hook/pythonpath.sh'
+[343.809s] Level 1:colcon.colcon_core.environment:checking '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/bin'
+[343.810s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/package.ps1'
+[343.810s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/package.dsv'
+[343.812s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/package.sh'
+[343.813s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/package.bash'
+[343.814s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/moveit_msgs/package.zsh'
+[343.815s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetcobot/CJ_ws/moveit_ws/install/moveit_msgs/share/colcon-core/packages/moveit_msgs)
+[343.819s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[343.819s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[343.820s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[343.820s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[343.834s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[343.834s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[343.834s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[343.876s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[343.876s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetcobot/CJ_ws/moveit_ws/install/local_setup.ps1'
+[343.878s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetcobot/CJ_ws/moveit_ws/install/_local_setup_util_ps1.py'
+[343.879s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetcobot/CJ_ws/moveit_ws/install/setup.ps1'
+[343.882s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetcobot/CJ_ws/moveit_ws/install/local_setup.sh'
+[343.883s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetcobot/CJ_ws/moveit_ws/install/_local_setup_util_sh.py'
+[343.884s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetcobot/CJ_ws/moveit_ws/install/setup.sh'
+[343.886s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetcobot/CJ_ws/moveit_ws/install/local_setup.bash'
+[343.887s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetcobot/CJ_ws/moveit_ws/install/setup.bash'
+[343.888s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetcobot/CJ_ws/moveit_ws/install/local_setup.zsh'
+[343.889s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetcobot/CJ_ws/moveit_ws/install/setup.zsh'

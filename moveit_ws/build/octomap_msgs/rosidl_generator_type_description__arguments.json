@@ -1,0 +1,16 @@
+{
+  "package_name": "octomap_msgs",
+  "output_dir": "/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs/rosidl_generator_type_description/octomap_msgs",
+  "idl_tuples": [
+    "/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs/rosidl_adapter/octomap_msgs:msg/Octomap.idl",
+    "/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs/rosidl_adapter/octomap_msgs:msg/OctomapWithPose.idl",
+    "/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs/rosidl_adapter/octomap_msgs:srv/BoundingBoxQuery.idl",
+    "/home/jetcobot/CJ_ws/moveit_ws/build/octomap_msgs/rosidl_adapter/octomap_msgs:srv/GetOctomap.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs"
+  ]
+}

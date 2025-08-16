@@ -1,0 +1,9 @@
+{
+  "package_name": "octomap_msgs",
+  "non_idl_tuples": [
+    "/home/jetcobot/CJ_ws/moveit_ws/src/octomap_msgs:msg/Octomap.msg",
+    "/home/jetcobot/CJ_ws/moveit_ws/src/octomap_msgs:msg/OctomapWithPose.msg",
+    "/home/jetcobot/CJ_ws/moveit_ws/src/octomap_msgs:srv/BoundingBoxQuery.srv",
+    "/home/jetcobot/CJ_ws/moveit_ws/src/octomap_msgs:srv/GetOctomap.srv"
+  ]
+}

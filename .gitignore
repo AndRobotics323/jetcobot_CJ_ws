@@ -1,0 +1,7 @@
+# 주석은 이렇게 작성
+*.log          # 모든 .log 파일 제외
+*/build/         # build 폴더 전체 제외
+*/install/         # install 폴더 전체 제외
+*/log/         # log 폴더 전체 제외
+
+
